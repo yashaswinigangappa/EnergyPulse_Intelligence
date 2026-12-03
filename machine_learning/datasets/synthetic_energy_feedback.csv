@@ -1,0 +1,371 @@
+record_id,text,sentiment,issue_category,template_group,dataset_origin,is_synthetic
+syn_0001,Unexpected blackout hit our neighborhood for two hours without any restoration estimate.,negative,power interruption,power_interruption_negative_0,synthetic_energypulse,True
+syn_0002,Unexpected blackout hit our neighborhood for four hours without any restoration estimate.,negative,power interruption,power_interruption_negative_0,synthetic_energypulse,True
+syn_0003,Unexpected blackout hit our neighborhood for six hours without any restoration estimate.,negative,power interruption,power_interruption_negative_0,synthetic_energypulse,True
+syn_0004,"Feeder line keeps tripping every evening after sunset, disrupting work and study.",negative,power interruption,power_interruption_negative_1,synthetic_energypulse,True
+syn_0005,Power supply has failed repeatedly since morning and nobody updated the outage tracker.,negative,power interruption,power_interruption_negative_2,synthetic_energypulse,True
+syn_0006,Sudden outage after a mild drizzle left the entire block without electricity overnight.,negative,power interruption,power_interruption_negative_3,synthetic_energypulse,True
+syn_0007,Unannounced load shedding returned for two hours today despite normal grid demand.,negative,power interruption,power_interruption_negative_4,synthetic_energypulse,True
+syn_0008,Unannounced load shedding returned for four hours today despite normal grid demand.,negative,power interruption,power_interruption_negative_4,synthetic_energypulse,True
+syn_0009,Unannounced load shedding returned for six hours today despite normal grid demand.,negative,power interruption,power_interruption_negative_4,synthetic_energypulse,True
+syn_0010,Substation breaker tripped twice before noon and appliances shut down abruptly.,negative,power interruption,power_interruption_negative_5,synthetic_energypulse,True
+syn_0011,No power at home for two hours; backup inverter batteries are completely drained.,negative,power interruption,power_interruption_negative_6,synthetic_energypulse,True
+syn_0012,No power at home for four hours; backup inverter batteries are completely drained.,negative,power interruption,power_interruption_negative_6,synthetic_energypulse,True
+syn_0013,No power at home for six hours; backup inverter batteries are completely drained.,negative,power interruption,power_interruption_negative_6,synthetic_energypulse,True
+syn_0014,Overhead conductor snapped near the main road and power remains disconnected.,negative,power interruption,power_interruption_negative_7,synthetic_energypulse,True
+syn_0015,Chronic afternoon power cuts are halting small clinics and water pumps locally.,negative,power interruption,power_interruption_negative_8,synthetic_energypulse,True
+syn_0016,Outage restoration took nearly two hours with zero SMS communication to consumers.,negative,power interruption,power_interruption_negative_9,synthetic_energypulse,True
+syn_0017,Outage restoration took nearly four hours with zero SMS communication to consumers.,negative,power interruption,power_interruption_negative_9,synthetic_energypulse,True
+syn_0018,Outage restoration took nearly six hours with zero SMS communication to consumers.,negative,power interruption,power_interruption_negative_9,synthetic_energypulse,True
+syn_0019,The electricity supply was not restored on time after the feeder breakdown.,negative,power interruption,power_interruption_negative_10,synthetic_energypulse,True
+syn_0020,Repeated blackouts across our sector have made daily work impossible this week.,negative,power interruption,power_interruption_negative_11,synthetic_energypulse,True
+syn_0021,Power went down three times before lunch and came back without stable load.,negative,power interruption,power_interruption_negative_12,synthetic_energypulse,True
+syn_0022,Unplanned outage left our apartment complex in darkness for two hours tonight.,negative,power interruption,power_interruption_negative_13,synthetic_energypulse,True
+syn_0023,Unplanned outage left our apartment complex in darkness for four hours tonight.,negative,power interruption,power_interruption_negative_13,synthetic_energypulse,True
+syn_0024,Unplanned outage left our apartment complex in darkness for six hours tonight.,negative,power interruption,power_interruption_negative_13,synthetic_energypulse,True
+syn_0025,Grid trip cut off electricity to the entire market lane during peak evening hours.,negative,power interruption,power_interruption_negative_14,synthetic_energypulse,True
+syn_0026,Power was not available for two hours because the local fuse blew again.,negative,power interruption,power_interruption_negative_15,synthetic_energypulse,True
+syn_0027,Power was not available for four hours because the local fuse blew again.,negative,power interruption,power_interruption_negative_15,synthetic_energypulse,True
+syn_0028,Power was not available for six hours because the local fuse blew again.,negative,power interruption,power_interruption_negative_15,synthetic_energypulse,True
+syn_0029,Blackout hit right after evening switching and customer alerts never arrived.,negative,power interruption,power_interruption_negative_16,synthetic_energypulse,True
+syn_0030,Ongoing outages every second day have made electricity supply totally undependable.,negative,power interruption,power_interruption_negative_17,synthetic_energypulse,True
+syn_0031,Power stayed completely uninterrupted throughout the storm and heavy wind last night.,positive,power interruption,power_interruption_positive_0,synthetic_energypulse,True
+syn_0032,Line crew isolated the cable fault and restored electricity within fifteen minutes.,positive,power interruption,power_interruption_positive_1,synthetic_energypulse,True
+syn_0033,Line crew isolated the cable fault and restored electricity within twenty minutes.,positive,power interruption,power_interruption_positive_1,synthetic_energypulse,True
+syn_0034,Line crew isolated the cable fault and restored electricity within thirty minutes.,positive,power interruption,power_interruption_positive_1,synthetic_energypulse,True
+syn_0035,Advance outage alert arrived a day early and supply returned ahead of schedule.,positive,power interruption,power_interruption_positive_2,synthetic_energypulse,True
+syn_0036,Grid reliability has improved noticeably this quarter with zero unplanned blackouts.,positive,power interruption,power_interruption_positive_3,synthetic_energypulse,True
+syn_0037,Emergency repair team replaced the blown pole fuse quickly and restored power fast.,positive,power interruption,power_interruption_positive_4,synthetic_energypulse,True
+syn_0038,No interruptions occurred during peak evening cooling demand all month.,positive,power interruption,power_interruption_positive_5,synthetic_energypulse,True
+syn_0039,Automatic feeder switching kept downtime under two minutes during maintenance.,positive,power interruption,power_interruption_positive_6,synthetic_energypulse,True
+syn_0040,Dependable round-the-clock power supply eliminated our reliance on diesel backup.,positive,power interruption,power_interruption_positive_7,synthetic_energypulse,True
+syn_0041,Prompt fault clearance prevented a prolonged blackout in our residential block.,positive,power interruption,power_interruption_positive_8,synthetic_energypulse,True
+syn_0042,Transformer changeover happened smoothly and electricity remained steady all week.,positive,power interruption,power_interruption_positive_9,synthetic_energypulse,True
+syn_0043,No blackouts or unscheduled feeder shutdowns happened anywhere in our ward this month.,positive,power interruption,power_interruption_positive_10,synthetic_energypulse,True
+syn_0044,Restoration crew worked through rain and brought power back in under fifteen minutes.,positive,power interruption,power_interruption_positive_11,synthetic_energypulse,True
+syn_0045,Restoration crew worked through rain and brought power back in under twenty minutes.,positive,power interruption,power_interruption_positive_11,synthetic_energypulse,True
+syn_0046,Restoration crew worked through rain and brought power back in under thirty minutes.,positive,power interruption,power_interruption_positive_11,synthetic_energypulse,True
+syn_0047,Continuous electricity availability without sudden trips made working from home easy.,positive,power interruption,power_interruption_positive_12,synthetic_energypulse,True
+syn_0048,Reliability on our suburban feeder has never been better than this season.,positive,power interruption,power_interruption_positive_13,synthetic_energypulse,True
+syn_0049,Received a utility SMS noting a planned two hours maintenance shutdown this Sunday.,neutral,power interruption,power_interruption_neutral_0,synthetic_energypulse,True
+syn_0050,Received a utility SMS noting a planned four hours maintenance shutdown this Sunday.,neutral,power interruption,power_interruption_neutral_0,synthetic_energypulse,True
+syn_0051,Received a utility SMS noting a planned six hours maintenance shutdown this Sunday.,neutral,power interruption,power_interruption_neutral_0,synthetic_energypulse,True
+syn_0052,Supply switched over to the backup feeder for roughly sixty seconds this morning.,neutral,power interruption,power_interruption_neutral_1,synthetic_energypulse,True
+syn_0053,Outage portal lists scheduled pole replacement work between ten and one today.,neutral,power interruption,power_interruption_neutral_2,synthetic_energypulse,True
+syn_0054,Feeder inspection is underway in our zone with an expected completion at noon.,neutral,power interruption,power_interruption_neutral_3,synthetic_energypulse,True
+syn_0055,Checking the estimated restoration window for the planned transformer maintenance.,neutral,power interruption,power_interruption_neutral_4,synthetic_energypulse,True
+syn_0056,Brief changeover flicker occurred around eight o'clock during substation testing.,neutral,power interruption,power_interruption_neutral_5,synthetic_energypulse,True
+syn_0057,Utility bulletin announced routine tree-clearing outage slots for next Tuesday.,neutral,power interruption,power_interruption_neutral_6,synthetic_energypulse,True
+syn_0058,Notification states power will temporarily turn off for cable jointing tomorrow.,neutral,power interruption,power_interruption_neutral_7,synthetic_energypulse,True
+syn_0059,Substation maintenance notice mentions a two-hour planned shutdown next weekend.,neutral,power interruption,power_interruption_neutral_8,synthetic_energypulse,True
+syn_0060,Outage status map currently shows routine feeder switching in sector four.,neutral,power interruption,power_interruption_neutral_9,synthetic_energypulse,True
+syn_0061,Scheduled transformer oil filtration will pause supply briefly on Thursday morning.,neutral,power interruption,power_interruption_neutral_10,synthetic_energypulse,True
+syn_0062,Power blinked once during grid synchronization around noon.,neutral,power interruption,power_interruption_neutral_11,synthetic_energypulse,True
+syn_0063,Monthly electricity invoice doubled suddenly even though meter readings stayed flat.,negative,billing,billing_negative_0,synthetic_energypulse,True
+syn_0064,Printed units on the bill do not match the digital display on our smart meter.,negative,billing,billing_negative_1,synthetic_energypulse,True
+syn_0065,Payment was deducted twice via UPI while the consumer portal still flags overdue.,negative,billing,billing_negative_2,synthetic_energypulse,True
+syn_0066,Received estimated average bills for three straight months instead of actual reads.,negative,billing,billing_negative_3,synthetic_energypulse,True
+syn_0067,Late penalty was tacked onto my statement even though payment cleared before due date.,negative,billing,billing_negative_4,synthetic_energypulse,True
+syn_0068,Smart meter billing portal generated a bogus arrears line that remains unresolved.,negative,billing,billing_negative_5,synthetic_energypulse,True
+syn_0069,"Billing cycle stretched to forty-eight days, pushing consumption into the top slab.",negative,billing,billing_negative_6,synthetic_energypulse,True
+syn_0070,Invoice PDF omits itemized fixed charges and fuel adjustment calculations.,negative,billing,billing_negative_7,synthetic_energypulse,True
+syn_0071,Billing dispute filed two weeks ago has not received a revised statement yet.,negative,billing,billing_negative_8,synthetic_energypulse,True
+syn_0072,Incorrect disconnection warning arrived despite zero pending balance on the account.,negative,billing,billing_negative_9,synthetic_energypulse,True
+syn_0073,Auto-debit failed silently and triggered an unfair reconnection charge on the bill.,negative,billing,billing_negative_10,synthetic_energypulse,True
+syn_0074,Net-metering credit did not appear on this month's electricity statement.,negative,billing,billing_negative_11,synthetic_energypulse,True
+syn_0075,Bill amount is not accurate because the meter reader never checked our digital dial.,negative,billing,billing_negative_12,synthetic_energypulse,True
+syn_0076,Wrong previous-reading carryover inflated our current billing statement sharply.,negative,billing,billing_negative_13,synthetic_energypulse,True
+syn_0077,Duplicate service tax line appeared on the invoice and portal offers no correction button.,negative,billing,billing_negative_14,synthetic_energypulse,True
+syn_0078,Account statement still shows unpaid arrears that we cleared at the counter last month.,negative,billing,billing_negative_15,synthetic_energypulse,True
+syn_0079,Estimated billing keeps overcharging closed apartments with zero real consumption.,negative,billing,billing_negative_16,synthetic_energypulse,True
+syn_0080,No breakdown of demand charges was included in the revised invoice email.,negative,billing,billing_negative_17,synthetic_energypulse,True
+syn_0081,Smart meter billing matches my daily usage logs down to the exact kilowatt-hour.,positive,billing,billing_positive_0,synthetic_energypulse,True
+syn_0082,Online bill payment and instant PDF receipt generation worked effortlessly today.,positive,billing,billing_positive_1,synthetic_energypulse,True
+syn_0083,Billing error on our commercial meter was corrected within two working days.,positive,billing,billing_positive_2,synthetic_energypulse,True
+syn_0084,"New invoice layout clearly breaks down slab charges, fixed fees, and taxes.",positive,billing,billing_positive_3,synthetic_energypulse,True
+syn_0085,Timely due-date reminders and zero-fee portal payments make billing stress-free.,positive,billing,billing_positive_4,synthetic_energypulse,True
+syn_0086,Solar export units were accurately credited on this month's utility statement.,positive,billing,billing_positive_5,synthetic_energypulse,True
+syn_0087,Paperless monthly statements arrive reliably on the first of every billing cycle.,positive,billing,billing_positive_6,synthetic_energypulse,True
+syn_0088,Excess security deposit adjustment showed up automatically as a bill credit.,positive,billing,billing_positive_7,synthetic_energypulse,True
+syn_0089,Automated meter reading ended all estimated-bill surprises in our building.,positive,billing,billing_positive_8,synthetic_energypulse,True
+syn_0090,Prepaid meter top-up reflected on the consumer dashboard within thirty seconds.,positive,billing,billing_positive_9,synthetic_energypulse,True
+syn_0091,No billing discrepancies occurred all year since our smart meter went online.,positive,billing,billing_positive_10,synthetic_energypulse,True
+syn_0092,Revised electricity bill removed the late fee promptly after bank proof upload.,positive,billing,billing_positive_11,synthetic_energypulse,True
+syn_0093,Monthly invoice reflects exact meter readings with zero hidden penalties.,positive,billing,billing_positive_12,synthetic_energypulse,True
+syn_0094,Quick auto-pay reconciliation and clear receipt history on the billing tab.,positive,billing,billing_positive_13,synthetic_energypulse,True
+syn_0095,Downloaded the monthly invoice PDF to verify net-metering rollover units.,neutral,billing,billing_neutral_0,synthetic_energypulse,True
+syn_0096,Billing cycle date for residential consumers shifted from the fifth to the tenth.,neutral,billing,billing_neutral_1,synthetic_energypulse,True
+syn_0097,Requested duplicate copies of the past six invoices for annual tax filing.,neutral,billing,billing_neutral_2,synthetic_energypulse,True
+syn_0098,Meter reader recorded the closing monthly reading at our premises this afternoon.,neutral,billing,billing_neutral_3,synthetic_energypulse,True
+syn_0099,Checking when annual security deposit interest is credited on consumer bills.,neutral,billing,billing_neutral_4,synthetic_energypulse,True
+syn_0100,Updated the registered email address for receiving monthly e-bills.,neutral,billing,billing_neutral_5,synthetic_energypulse,True
+syn_0101,Noticed a separate regulatory surcharge row added to the latest invoice template.,neutral,billing,billing_neutral_6,synthetic_energypulse,True
+syn_0102,Statement reflects two hundred forty units billed for the standard thirty-day period.,neutral,billing,billing_neutral_7,synthetic_energypulse,True
+syn_0103,Monthly electricity statement arrived via email with standard thirty-day meter logs.,neutral,billing,billing_neutral_8,synthetic_energypulse,True
+syn_0104,Comparing previous month's meter index with the current printed invoice.,neutral,billing,billing_neutral_9,synthetic_energypulse,True
+syn_0105,Submitted meter photograph on the self-billing form before the cutoff date.,neutral,billing,billing_neutral_10,synthetic_energypulse,True
+syn_0106,Invoice shows zero balance carried forward from the prior billing period.,neutral,billing,billing_neutral_11,synthetic_energypulse,True
+syn_0107,Severe voltage spikes late at night damaged our refrigerator compressor.,negative,voltage fluctuation,voltage_fluctuation_negative_0,synthetic_energypulse,True
+syn_0108,Low voltage under 165V stops air conditioners and borewell motors from starting.,negative,voltage fluctuation,voltage_fluctuation_negative_1,synthetic_energypulse,True
+syn_0109,Household lights dim and brighten unpredictably throughout the evening peak.,negative,voltage fluctuation,voltage_fluctuation_negative_2,synthetic_energypulse,True
+syn_0110,"Voltage sags every afternoon, causing appliance stabilizers to trip repeatedly.",negative,voltage fluctuation,voltage_fluctuation_negative_3,synthetic_energypulse,True
+syn_0111,Unbalanced three-phase voltage burned out our office UPS battery charger.,negative,voltage fluctuation,voltage_fluctuation_negative_4,synthetic_energypulse,True
+syn_0112,Loose neutral wire on the distribution pole creates dangerous voltage surges.,negative,voltage fluctuation,voltage_fluctuation_negative_5,synthetic_energypulse,True
+syn_0113,Workshop machinery stalls due to chronic phase-to-phase voltage imbalance.,negative,voltage fluctuation,voltage_fluctuation_negative_6,synthetic_energypulse,True
+syn_0114,Evening voltage drops make LED fixtures flicker continuously across the lane.,negative,voltage fluctuation,voltage_fluctuation_negative_7,synthetic_energypulse,True
+syn_0115,Voltage stays unstable between 155V and 260V whenever nearby pumps run.,negative,voltage fluctuation,voltage_fluctuation_negative_8,synthetic_energypulse,True
+syn_0116,Post-restoration power surge fried two ceiling fans and a television adapter.,negative,voltage fluctuation,voltage_fluctuation_negative_9,synthetic_energypulse,True
+syn_0117,Substation tap settings have not fixed the persistent low-voltage feeder issue.,negative,voltage fluctuation,voltage_fluctuation_negative_10,synthetic_energypulse,True
+syn_0118,Voltage is not stable in our rural feeder during morning irrigation hours.,negative,voltage fluctuation,voltage_fluctuation_negative_11,synthetic_energypulse,True
+syn_0119,Sudden high-voltage spike burnt out the microwave transformer last evening.,negative,voltage fluctuation,voltage_fluctuation_negative_12,synthetic_energypulse,True
+syn_0120,Voltage never stays above 180V after seven in the evening in our lane.,negative,voltage fluctuation,voltage_fluctuation_negative_13,synthetic_energypulse,True
+syn_0121,Frequent voltage swells keep triggering over-voltage cutoffs on home inverters.,negative,voltage fluctuation,voltage_fluctuation_negative_14,synthetic_energypulse,True
+syn_0122,Poor neutral earthing causes wild voltage swings across neighboring houses.,negative,voltage fluctuation,voltage_fluctuation_negative_15,synthetic_energypulse,True
+syn_0123,Equipment shuts off constantly because supply voltage fluctuates without warning.,negative,voltage fluctuation,voltage_fluctuation_negative_16,synthetic_energypulse,True
+syn_0124,Low voltage makes fans spin slowly and refrigerators hum dangerously loud.,negative,voltage fluctuation,voltage_fluctuation_negative_17,synthetic_energypulse,True
+syn_0125,Voltage has stayed steady near 230V since the new transformer was commissioned.,positive,voltage fluctuation,voltage_fluctuation_positive_0,synthetic_energypulse,True
+syn_0126,No more dimming lights or stabilizer alarms after the capacitor bank upgrade.,positive,voltage fluctuation,voltage_fluctuation_positive_1,synthetic_energypulse,True
+syn_0127,Voltage stability across our industrial feeder has been rock solid all month.,positive,voltage fluctuation,voltage_fluctuation_positive_2,synthetic_energypulse,True
+syn_0128,Field crew balanced the three-phase load and eliminated evening flickering.,positive,voltage fluctuation,voltage_fluctuation_positive_3,synthetic_energypulse,True
+syn_0129,Consistent 230V supply through peak summer heat kept sensitive electronics safe.,positive,voltage fluctuation,voltage_fluctuation_positive_4,synthetic_energypulse,True
+syn_0130,Tap-changer adjustment resolved the chronic low-voltage complaint immediately.,positive,voltage fluctuation,voltage_fluctuation_positive_5,synthetic_energypulse,True
+syn_0131,Smart meter logs confirm voltage stayed within tight tolerance limits all week.,positive,voltage fluctuation,voltage_fluctuation_positive_6,synthetic_energypulse,True
+syn_0132,Replacing the corroded service drop cable cured the voltage drop at our meter.,positive,voltage fluctuation,voltage_fluctuation_positive_7,synthetic_energypulse,True
+syn_0133,Proactive phase balancing kept household supply smooth during high load.,positive,voltage fluctuation,voltage_fluctuation_positive_8,synthetic_energypulse,True
+syn_0134,Steady voltage across all three phases supports uninterrupted clinic equipment.,positive,voltage fluctuation,voltage_fluctuation_positive_9,synthetic_energypulse,True
+syn_0135,No voltage surges or brownout sags occurred throughout the peak heatwave.,positive,voltage fluctuation,voltage_fluctuation_positive_10,synthetic_energypulse,True
+syn_0136,Line voltage has never fluctuated outside safe range since transformer servicing.,positive,voltage fluctuation,voltage_fluctuation_positive_11,synthetic_energypulse,True
+syn_0137,Upgraded feeder regulator keeps household voltage rock steady day and night.,positive,voltage fluctuation,voltage_fluctuation_positive_12,synthetic_energypulse,True
+syn_0138,Zero stabilizer trips recorded this month thanks to clean voltage control.,positive,voltage fluctuation,voltage_fluctuation_positive_13,synthetic_energypulse,True
+syn_0139,Measured incoming supply at 228V this afternoon with a calibrated multimeter.,neutral,voltage fluctuation,voltage_fluctuation_neutral_0,synthetic_energypulse,True
+syn_0140,Utility crew inspected pole transformer tap settings along our street today.,neutral,voltage fluctuation,voltage_fluctuation_neutral_1,synthetic_energypulse,True
+syn_0141,Installed a whole-home surge protector while tracking hourly smart meter voltage.,neutral,voltage fluctuation,voltage_fluctuation_neutral_2,synthetic_energypulse,True
+syn_0142,Observed a momentary two-second voltage dip during morning feeder switching.,neutral,voltage fluctuation,voltage_fluctuation_neutral_3,synthetic_energypulse,True
+syn_0143,Reviewing daily minimum and maximum voltage logs on the consumer app.,neutral,voltage fluctuation,voltage_fluctuation_neutral_4,synthetic_energypulse,True
+syn_0144,Technician tested phase-to-neutral readings at the neighborhood feeder pillar.,neutral,voltage fluctuation,voltage_fluctuation_neutral_5,synthetic_energypulse,True
+syn_0145,Requested a formal forty-eight-hour voltage recorder check from the division.,neutral,voltage fluctuation,voltage_fluctuation_neutral_6,synthetic_energypulse,True
+syn_0146,Noted a slight afternoon sag to 212V during peak cooling demand.,neutral,voltage fluctuation,voltage_fluctuation_neutral_7,synthetic_energypulse,True
+syn_0147,Smart meter recorded phase voltage between 222V and 234V over the past day.,neutral,voltage fluctuation,voltage_fluctuation_neutral_8,synthetic_energypulse,True
+syn_0148,Checking three-phase voltage balance readings at the main distribution board.,neutral,voltage fluctuation,voltage_fluctuation_neutral_9,synthetic_energypulse,True
+syn_0149,Utility scheduled automatic tap-changer calibration at the local substation.,neutral,voltage fluctuation,voltage_fluctuation_neutral_10,synthetic_energypulse,True
+syn_0150,Recorded baseline voltage measurements before connecting the workshop lathe.,neutral,voltage fluctuation,voltage_fluctuation_neutral_11,synthetic_energypulse,True
+syn_0151,Frequent harmonic distortion and micro-flickers reset laboratory instruments daily.,negative,supply quality,supply_quality_negative_0,synthetic_energypulse,True
+syn_0152,Sagging exposed overhead wires spark dangerously whenever evening winds blow.,negative,supply quality,supply_quality_negative_1,synthetic_energypulse,True
+syn_0153,Rusted junction box at the corner leaks sparks and causes intermittent flickering.,negative,supply quality,supply_quality_negative_2,synthetic_energypulse,True
+syn_0154,Persistent transformer humming and brownouts corrupt workstation storage drives.,negative,supply quality,supply_quality_negative_3,synthetic_energypulse,True
+syn_0155,Loose pole clamp connection makes lights flicker whenever heavy rain starts.,negative,supply quality,supply_quality_negative_4,synthetic_energypulse,True
+syn_0156,Weathered bare conductors badly need replacement to stop frequent arcing.,negative,supply quality,supply_quality_negative_5,synthetic_energypulse,True
+syn_0157,Poor earthing at the street distribution pillar caused shocks on damp walls.,negative,supply quality,supply_quality_negative_6,synthetic_energypulse,True
+syn_0158,Unbalanced feeder loading leads to recurring single-phasing across homes.,negative,supply quality,supply_quality_negative_7,synthetic_energypulse,True
+syn_0159,Faulty underground cable joint fails every few weeks causing dirty power.,negative,supply quality,supply_quality_negative_8,synthetic_energypulse,True
+syn_0160,Micro-brownouts during peak load stall CNC equipment without tripping breakers.,negative,supply quality,supply_quality_negative_9,synthetic_energypulse,True
+syn_0161,Transformer oil leak on the roadside pole has gone unaddressed for weeks.,negative,supply quality,supply_quality_negative_10,synthetic_energypulse,True
+syn_0162,Supply quality is not clean enough for medical imaging units without conditioning.,negative,supply quality,supply_quality_negative_11,synthetic_energypulse,True
+syn_0163,Electricity service has not been reliable this month due to constant flickering.,negative,supply quality,supply_quality_negative_12,synthetic_energypulse,True
+syn_0164,Overhead junction box sparks loudly whenever moisture hits the bare joints.,negative,supply quality,supply_quality_negative_13,synthetic_energypulse,True
+syn_0165,Continuous brownouts and frequency drift keep tripping our server power supplies.,negative,supply quality,supply_quality_negative_14,synthetic_energypulse,True
+syn_0166,Service drop cable insulation is peeling and poses an immediate arcing hazard.,negative,supply quality,supply_quality_negative_15,synthetic_energypulse,True
+syn_0167,Power quality deteriorates every evening with noticeable lamp flicker and hum.,negative,supply quality,supply_quality_negative_16,synthetic_energypulse,True
+syn_0168,No preventive maintenance was done on the corroded feeder pillar despite complaints.,negative,supply quality,supply_quality_negative_17,synthetic_energypulse,True
+syn_0169,Underground cabling conversion made supply quality clean and flicker-free.,positive,supply quality,supply_quality_positive_0,synthetic_energypulse,True
+syn_0170,Zero micro-interruptions or waveform glitches observed in our lab this quarter.,positive,supply quality,supply_quality_positive_1,synthetic_energypulse,True
+syn_0171,Replacing bare overhead wires with insulated bunched cables boosted safety.,positive,supply quality,supply_quality_positive_2,synthetic_energypulse,True
+syn_0172,"Clean, stable power quality keeps hospital diagnostic machines running smoothly.",positive,supply quality,supply_quality_positive_3,synthetic_energypulse,True
+syn_0173,"Crew tightened loose pole hardware and washed insulators, ending all sparking.",positive,supply quality,supply_quality_positive_4,synthetic_energypulse,True
+syn_0174,New ring main unit switchgear noticeably improved overall feeder stability.,positive,supply quality,supply_quality_positive_5,synthetic_energypulse,True
+syn_0175,Preventive line patrolling and pruning kept supply spotless during monsoon gusts.,positive,supply quality,supply_quality_positive_6,synthetic_energypulse,True
+syn_0176,Upgraded substation protection relays isolated faults without disturbing neighbors.,positive,supply quality,supply_quality_positive_7,synthetic_energypulse,True
+syn_0177,Modernized earthing and sealed feeder pillars improved neighborhood safety.,positive,supply quality,supply_quality_positive_8,synthetic_energypulse,True
+syn_0178,"Satisfied with the clean, consistent electricity delivery across our zone.",positive,supply quality,supply_quality_positive_9,synthetic_energypulse,True
+syn_0179,Electricity delivery has been reliable and free of flickers all quarter.,positive,supply quality,supply_quality_positive_10,synthetic_energypulse,True
+syn_0180,No brownouts or line sparking occurred after the distribution box overhaul.,positive,supply quality,supply_quality_positive_11,synthetic_energypulse,True
+syn_0181,Insulated aerial cables dramatically improved reliability during heavy storms.,positive,supply quality,supply_quality_positive_12,synthetic_energypulse,True
+syn_0182,"Our manufacturing floor gets clean, steady three-phase power without distortion.",positive,supply quality,supply_quality_positive_13,synthetic_energypulse,True
+syn_0183,Patrol crew photographed overhead insulators along the main road for scheduling.,neutral,supply quality,supply_quality_neutral_0,synthetic_energypulse,True
+syn_0184,Aerial bunched cable stringing is halfway finished in our residential sector.,neutral,supply quality,supply_quality_neutral_1,synthetic_energypulse,True
+syn_0185,Power quality analyzer was attached at the distribution transformer for testing.,neutral,supply quality,supply_quality_neutral_2,synthetic_energypulse,True
+syn_0186,Routine thermal imaging of substation transformers is underway this week.,neutral,supply quality,supply_quality_neutral_3,synthetic_energypulse,True
+syn_0187,Submitted a pole alignment observation note for civil reinforcement review.,neutral,supply quality,supply_quality_neutral_4,synthetic_energypulse,True
+syn_0188,Maintenance staff are replacing weathered cross-arms along the bypass line.,neutral,supply quality,supply_quality_neutral_5,synthetic_energypulse,True
+syn_0189,Checking power factor readings on our commercial meter display.,neutral,supply quality,supply_quality_neutral_6,synthetic_energypulse,True
+syn_0190,Completed preventive inspection checklist for the local feeder ring main unit.,neutral,supply quality,supply_quality_neutral_7,synthetic_energypulse,True
+syn_0191,Engineers are logging harmonic distortion figures at the industrial substation.,neutral,supply quality,supply_quality_neutral_8,synthetic_energypulse,True
+syn_0192,Scheduled insulator washing is planned along the coastal feeder tomorrow.,neutral,supply quality,supply_quality_neutral_9,synthetic_energypulse,True
+syn_0193,Inspecting earthing resistance values at the apartment distribution panel.,neutral,supply quality,supply_quality_neutral_10,synthetic_energypulse,True
+syn_0194,Feeder crew marked old service cables slated for underground conversion.,neutral,supply quality,supply_quality_neutral_11,synthetic_energypulse,True
+syn_0195,Helpline kept me on hold for forty minutes before dropping the call unanswered.,negative,customer service,customer_service_negative_0,synthetic_energypulse,True
+syn_0196,Complaint ticket was closed as resolved even though no technician ever visited.,negative,customer service,customer_service_negative_1,synthetic_energypulse,True
+syn_0197,Division office staff gave contradictory paperwork instructions for name transfer.,negative,customer service,customer_service_negative_2,synthetic_energypulse,True
+syn_0198,New meter connection request has sat pending for a month without any update.,negative,customer service,customer_service_negative_3,synthetic_energypulse,True
+syn_0199,Consumer app crashes repeatedly whenever attaching a photo of a damaged pole.,negative,customer service,customer_service_negative_4,synthetic_energypulse,True
+syn_0200,Automated chat bot offers generic replies and blocks escalation to a human agent.,negative,customer service,customer_service_negative_5,synthetic_energypulse,True
+syn_0201,Field crew asked for extra documents not listed anywhere on the official portal.,negative,customer service,customer_service_negative_6,synthetic_energypulse,True
+syn_0202,Nobody called back after we reported a live sparking wire emergency.,negative,customer service,customer_service_negative_7,synthetic_energypulse,True
+syn_0203,Grievance ticket has remained stuck in assigned status for twelve days.,negative,customer service,customer_service_negative_8,synthetic_energypulse,True
+syn_0204,Support desk provided the wrong office address for meter verification.,negative,customer service,customer_service_negative_9,synthetic_energypulse,True
+syn_0205,Email support takes over a week to answer straightforward load-change questions.,negative,customer service,customer_service_negative_10,synthetic_energypulse,True
+syn_0206,Service counter closed an hour before posted closing time without notice.,negative,customer service,customer_service_negative_11,synthetic_energypulse,True
+syn_0207,Customer care agents never follow up on escalated meter replacement tickets.,negative,customer service,customer_service_negative_12,synthetic_energypulse,True
+syn_0208,No confirmation SMS arrived after submitting an emergency fault complaint.,negative,customer service,customer_service_negative_13,synthetic_energypulse,True
+syn_0209,Toll-free line drops calls repeatedly during evening outage hours.,negative,customer service,customer_service_negative_14,synthetic_energypulse,True
+syn_0210,Portal ticket system does not allow attaching photos or tracking field visits.,negative,customer service,customer_service_negative_15,synthetic_energypulse,True
+syn_0211,Helpdesk staff refused to accept valid ownership documents without reason.,negative,customer service,customer_service_negative_16,synthetic_energypulse,True
+syn_0212,Complaint resolution took three weeks and still left the issue open.,negative,customer service,customer_service_negative_17,synthetic_energypulse,True
+syn_0213,"Helpline representative was courteous, logged the fault quickly, and sent a ticket ID.",positive,customer service,customer_service_positive_0,synthetic_energypulse,True
+syn_0214,WhatsApp grievance bot made reporting a blown pole fuse fast and simple.,positive,customer service,customer_service_positive_1,synthetic_energypulse,True
+syn_0215,Sanctioned load increase was approved online within two days with zero office visits.,positive,customer service,customer_service_positive_2,synthetic_energypulse,True
+syn_0216,Line technician called ahead and repaired our meter terminal professionally.,positive,customer service,customer_service_positive_3,synthetic_energypulse,True
+syn_0217,Grievance cell followed up by phone to confirm our issue was fully fixed.,positive,customer service,customer_service_positive_4,synthetic_energypulse,True
+syn_0218,Live SMS tracking links kept us updated through every stage of repair.,positive,customer service,customer_service_positive_5,synthetic_energypulse,True
+syn_0219,Ownership transfer paperwork at the customer center took less than fifteen minutes.,positive,customer service,customer_service_positive_6,synthetic_energypulse,True
+syn_0220,Appreciated the helpful engineer who inspected our service cable promptly.,positive,customer service,customer_service_positive_7,synthetic_energypulse,True
+syn_0221,Site inspection for our new connection occurred the morning after online payment.,positive,customer service,customer_service_positive_8,synthetic_energypulse,True
+syn_0222,Support team escalated our complaint quickly and resolved it the same afternoon.,positive,customer service,customer_service_positive_9,synthetic_energypulse,True
+syn_0223,Customer service officer explained the meter testing steps patiently and clearly.,positive,customer service,customer_service_positive_10,synthetic_energypulse,True
+syn_0224,Fast resolution of our name-change request without needing repeated visits.,positive,customer service,customer_service_positive_11,synthetic_energypulse,True
+syn_0225,Mobile app ticket notifications keep consumers informed at every step.,positive,customer service,customer_service_positive_12,synthetic_energypulse,True
+syn_0226,Responsive field crew fixed our junction box the very morning we called.,positive,customer service,customer_service_positive_13,synthetic_energypulse,True
+syn_0227,Opened a support ticket on the consumer portal for meter seal inspection.,neutral,customer service,customer_service_neutral_0,synthetic_energypulse,True
+syn_0228,Visited the zonal helpdesk to submit KYC verification forms for account transfer.,neutral,customer service,customer_service_neutral_1,synthetic_energypulse,True
+syn_0229,Received automated reference number for our street-light inquiry.,neutral,customer service,customer_service_neutral_2,synthetic_energypulse,True
+syn_0230,Posted office hours at the division service counter are nine-thirty to five-thirty.,neutral,customer service,customer_service_neutral_3,synthetic_energypulse,True
+syn_0231,Spoke with the customer desk regarding steps for three-phase meter conversion.,neutral,customer service,customer_service_neutral_4,synthetic_energypulse,True
+syn_0232,Uploaded identity proof on the utility website for profile verification.,neutral,customer service,customer_service_neutral_5,synthetic_energypulse,True
+syn_0233,Waiting for the scheduled smart meter installation appointment slot.,neutral,customer service,customer_service_neutral_6,synthetic_energypulse,True
+syn_0234,Confirmed via helpline that our request is queued for field inspection.,neutral,customer service,customer_service_neutral_7,synthetic_energypulse,True
+syn_0235,Scheduled technician visit window is listed between two and four tomorrow.,neutral,customer service,customer_service_neutral_8,synthetic_energypulse,True
+syn_0236,Checking ticket status code on the utility customer care portal.,neutral,customer service,customer_service_neutral_9,synthetic_energypulse,True
+syn_0237,Submitted online form to update the registered consumer mobile number.,neutral,customer service,customer_service_neutral_10,synthetic_energypulse,True
+syn_0238,Helpdesk issued an acknowledgement slip for the load modification request.,neutral,customer service,customer_service_neutral_11,synthetic_energypulse,True
+syn_0239,Rooftop solar net-metering approval has been delayed four months past installation.,negative,renewable energy,renewable_energy_negative_0,synthetic_energypulse,True
+syn_0240,Bi-directional meter is not configured to credit daytime solar power exports.,negative,renewable energy,renewable_energy_negative_1,synthetic_energypulse,True
+syn_0241,High afternoon grid voltage trips our rooftop solar inverter offline repeatedly.,negative,renewable energy,renewable_energy_negative_2,synthetic_energypulse,True
+syn_0242,Exported solar kilowatt-hours vanished from the latest billing summary.,negative,renewable energy,renewable_energy_negative_3,synthetic_energypulse,True
+syn_0243,Technical interconnection rules for hybrid solar battery systems remain unclear.,negative,renewable energy,renewable_energy_negative_4,synthetic_energypulse,True
+syn_0244,"Local storehouse ran out of net meters, stalling commissioned solar rooftops.",negative,renewable energy,renewable_energy_negative_5,synthetic_energypulse,True
+syn_0245,Feed-in tariff settlement for our community solar plant is six months overdue.,negative,renewable energy,renewable_energy_negative_6,synthetic_energypulse,True
+syn_0246,Portal rejects valid safety certificates when uploading rooftop PV applications.,negative,renewable energy,renewable_energy_negative_7,synthetic_energypulse,True
+syn_0247,Grid curtailment during windy afternoons wasted clean renewable generation.,negative,renewable energy,renewable_energy_negative_8,synthetic_energypulse,True
+syn_0248,Net-metering inspection slot was postponed three times without prior notice.,negative,renewable energy,renewable_energy_negative_9,synthetic_energypulse,True
+syn_0249,Frequent feeder frequency swings trigger anti-islanding shutdowns on our inverter.,negative,renewable energy,renewable_energy_negative_10,synthetic_energypulse,True
+syn_0250,Solar subsidy disbursement has not arrived months after final commissioning.,negative,renewable energy,renewable_energy_negative_11,synthetic_energypulse,True
+syn_0251,Net meter approval is not moving forward despite submitting all inspection papers.,negative,renewable energy,renewable_energy_negative_12,synthetic_energypulse,True
+syn_0252,Solar export credits have never been synced with our smart meter dashboard.,negative,renewable energy,renewable_energy_negative_13,synthetic_energypulse,True
+syn_0253,Wind and solar rooftop owners face arbitrary delays in grid synchronization.,negative,renewable energy,renewable_energy_negative_14,synthetic_energypulse,True
+syn_0254,Micro-inverter disconnects every afternoon due to high distribution line voltage.,negative,renewable energy,renewable_energy_negative_15,synthetic_energypulse,True
+syn_0255,Utility rejected our rooftop PV application without specifying any technical flaw.,negative,renewable energy,renewable_energy_negative_16,synthetic_energypulse,True
+syn_0256,Zero export credit was recorded during sunny summer weeks after meter swap.,negative,renewable energy,renewable_energy_negative_17,synthetic_energypulse,True
+syn_0257,Rooftop solar net-metering went live in two weeks and export credits show clearly.,positive,renewable energy,renewable_energy_positive_0,synthetic_energypulse,True
+syn_0258,Generating surplus clean solar energy reduced our electricity bill by seventy percent.,positive,renewable energy,renewable_energy_positive_1,synthetic_energypulse,True
+syn_0259,Online solar subsidy tracker is transparent and disbursed funds right on time.,positive,renewable energy,renewable_energy_positive_2,synthetic_energypulse,True
+syn_0260,Bi-directional smart meter displays hourly grid import and solar export cleanly.,positive,renewable energy,renewable_energy_positive_3,synthetic_energypulse,True
+syn_0261,Technical feasibility clearance for our commercial solar array arrived smoothly.,positive,renewable energy,renewable_energy_positive_4,synthetic_energypulse,True
+syn_0262,Daytime solar paired with off-peak EV charging cut household energy costs sharply.,positive,renewable energy,renewable_energy_positive_5,synthetic_energypulse,True
+syn_0263,Utility engineer completed net-meter testing professionally at our school.,positive,renewable energy,renewable_energy_positive_6,synthetic_energypulse,True
+syn_0264,Glad to see growing solar and wind capacity supplying the regional grid.,positive,renewable energy,renewable_energy_positive_7,synthetic_energypulse,True
+syn_0265,Exported over four hundred clean kilowatt-hours without a single inverter trip.,positive,renewable energy,renewable_energy_positive_8,synthetic_energypulse,True
+syn_0266,Green open-access energy application for our facility was processed efficiently.,positive,renewable energy,renewable_energy_positive_9,synthetic_energypulse,True
+syn_0267,Rooftop PV interconnection was approved rapidly with zero unnecessary site visits.,positive,renewable energy,renewable_energy_positive_10,synthetic_energypulse,True
+syn_0268,Clean energy generation credits offset almost our entire summer cooling bill.,positive,renewable energy,renewable_energy_positive_11,synthetic_energypulse,True
+syn_0269,Bi-directional net meter works seamlessly with our hybrid solar battery setup.,positive,renewable energy,renewable_energy_positive_12,synthetic_energypulse,True
+syn_0270,Utility green energy program makes switching to certified renewables effortless.,positive,renewable energy,renewable_energy_positive_13,synthetic_energypulse,True
+syn_0271,Submitted rooftop solar feasibility paperwork for a five-kilowatt home array.,neutral,renewable energy,renewable_energy_neutral_0,synthetic_energypulse,True
+syn_0272,Bi-directional meter was installed today; awaiting the first monthly export cycle.,neutral,renewable energy,renewable_energy_neutral_1,synthetic_energypulse,True
+syn_0273,Comparing net-metering and gross-metering guidelines published by the regulator.,neutral,renewable energy,renewable_energy_neutral_2,synthetic_energypulse,True
+syn_0274,Rooftop solar inverter generated eighteen kilowatt-hours under clear skies today.,neutral,renewable energy,renewable_energy_neutral_3,synthetic_energypulse,True
+syn_0275,Booked technical inspection date for grid-tied photovoltaic commissioning.,neutral,renewable energy,renewable_energy_neutral_4,synthetic_energypulse,True
+syn_0276,Reviewing time-of-day solar export credit rules in the latest utility circular.,neutral,renewable energy,renewable_energy_neutral_5,synthetic_energypulse,True
+syn_0277,Connected battery storage telemetry alongside the bi-directional utility meter.,neutral,renewable energy,renewable_energy_neutral_6,synthetic_energypulse,True
+syn_0278,Inquired about green tariff certification for our commercial building.,neutral,renewable energy,renewable_energy_neutral_7,synthetic_energypulse,True
+syn_0279,Uploaded inverter datasheet and single-line diagram to the solar portal.,neutral,renewable energy,renewable_energy_neutral_8,synthetic_energypulse,True
+syn_0280,Checking maximum sanctioned rooftop PV capacity for a three-phase home.,neutral,renewable energy,renewable_energy_neutral_9,synthetic_energypulse,True
+syn_0281,Net-metering commissioning report was signed by the sub-division engineer.,neutral,renewable energy,renewable_energy_neutral_10,synthetic_energypulse,True
+syn_0282,Tracking cumulative monthly solar generation vs grid import figures.,neutral,renewable energy,renewable_energy_neutral_11,synthetic_energypulse,True
+syn_0283,Recent residential tariff hike made monthly electricity unaffordable for families.,negative,electricity pricing,electricity_pricing_negative_0,synthetic_energypulse,True
+syn_0284,Evening time-of-day peak surcharge is far too steep for small workshops.,negative,electricity pricing,electricity_pricing_negative_1,synthetic_energypulse,True
+syn_0285,Fixed monthly demand fees climbed again even when our shop used minimal power.,negative,electricity pricing,electricity_pricing_negative_2,synthetic_energypulse,True
+syn_0286,Fuel cost adjustment jumped sharply on this bill with zero explanation.,negative,electricity pricing,electricity_pricing_negative_3,synthetic_energypulse,True
+syn_0287,Commercial slab tariffs penalize small neighborhood stores unfairly.,negative,electricity pricing,electricity_pricing_negative_4,synthetic_energypulse,True
+syn_0288,Overnight EV charging rate is barely lower than daytime peak electricity pricing.,negative,electricity pricing,electricity_pricing_negative_5,synthetic_energypulse,True
+syn_0289,Steep slab jump past three hundred units causes severe summer bill shock.,negative,electricity pricing,electricity_pricing_negative_6,synthetic_energypulse,True
+syn_0290,Cross-subsidy charges make grid electricity uncompetitive for small factories.,negative,electricity pricing,electricity_pricing_negative_7,synthetic_energypulse,True
+syn_0291,Utility failed to communicate the new seasonal tariff slabs clearly.,negative,electricity pricing,electricity_pricing_negative_8,synthetic_energypulse,True
+syn_0292,Minimum monthly charge feels excessive for rarely occupied seasonal properties.,negative,electricity pricing,electricity_pricing_negative_9,synthetic_energypulse,True
+syn_0293,Wrong tariff category code applied domestic rates higher than agricultural rates.,negative,electricity pricing,electricity_pricing_negative_10,synthetic_energypulse,True
+syn_0294,Electricity duty percentage rose quietly in the latest quarterly tariff order.,negative,electricity pricing,electricity_pricing_negative_11,synthetic_energypulse,True
+syn_0295,Tariff rates are not fair for small workshops operating during daytime shifts.,negative,electricity pricing,electricity_pricing_negative_12,synthetic_energypulse,True
+syn_0296,Steep peak-hour pricing makes running heat pumps unaffordable in winter evenings.,negative,electricity pricing,electricity_pricing_negative_13,synthetic_energypulse,True
+syn_0297,Sudden fuel adjustment surcharge added twenty percent to per-unit power prices.,negative,electricity pricing,electricity_pricing_negative_14,synthetic_energypulse,True
+syn_0298,No advance public notice was issued before raising fixed per-kilowatt charges.,negative,electricity pricing,electricity_pricing_negative_15,synthetic_energypulse,True
+syn_0299,Commercial electricity rate is excessively high compared to neighboring districts.,negative,electricity pricing,electricity_pricing_negative_16,synthetic_energypulse,True
+syn_0300,Time-of-day pricing rules penalize households unable to shift evening cooking load.,negative,electricity pricing,electricity_pricing_negative_17,synthetic_energypulse,True
+syn_0301,Off-peak nighttime rate discount lets us run EV charging and laundry cheaply.,positive,electricity pricing,electricity_pricing_positive_0,synthetic_energypulse,True
+syn_0302,Lifeline tariff slab keeps basic household electricity affordable for low usage.,positive,electricity pricing,electricity_pricing_positive_1,synthetic_energypulse,True
+syn_0303,Online tariff calculator makes estimating monthly costs simple and accurate.,positive,electricity pricing,electricity_pricing_positive_2,synthetic_energypulse,True
+syn_0304,Dedicated EV charging tariff is noticeably cheaper than standard commercial rates.,positive,electricity pricing,electricity_pricing_positive_3,synthetic_energypulse,True
+syn_0305,Predictable annual tariff schedule helps our business plan operating budgets.,positive,electricity pricing,electricity_pricing_positive_4,synthetic_energypulse,True
+syn_0306,Smart meter price alerts help our household shift heavy loads to cheaper hours.,positive,electricity pricing,electricity_pricing_positive_5,synthetic_energypulse,True
+syn_0307,Competitive green energy pricing encourages businesses to pick renewable power.,positive,electricity pricing,electricity_pricing_positive_6,synthetic_energypulse,True
+syn_0308,Clear regulatory breakdown explains fuel pass-through rates transparently.,positive,electricity pricing,electricity_pricing_positive_7,synthetic_energypulse,True
+syn_0309,Subsidized solar feeder rates lowered agricultural pumping expenses locally.,positive,electricity pricing,electricity_pricing_positive_8,synthetic_energypulse,True
+syn_0310,Reduced off-peak industrial pricing improved our manufacturing margins.,positive,electricity pricing,electricity_pricing_positive_9,synthetic_energypulse,True
+syn_0311,Hourly spot price visibility helps us save money without sacrificing comfort.,positive,electricity pricing,electricity_pricing_positive_10,synthetic_energypulse,True
+syn_0312,Fair tiered electricity pricing rewards energy conservation every month.,positive,electricity pricing,electricity_pricing_positive_11,synthetic_energypulse,True
+syn_0313,Lower weekend tariff window makes running heavy appliances very economical.,positive,electricity pricing,electricity_pricing_positive_12,synthetic_energypulse,True
+syn_0314,Transparent rate structure with zero unexpected tariff surcharges this quarter.,positive,electricity pricing,electricity_pricing_positive_13,synthetic_energypulse,True
+syn_0315,State electricity regulator released draft retail tariff slabs for next fiscal year.,neutral,electricity pricing,electricity_pricing_neutral_0,synthetic_energypulse,True
+syn_0316,Comparing peak and off-peak per-unit rates between six and ten in the evening.,neutral,electricity pricing,electricity_pricing_neutral_1,synthetic_energypulse,True
+syn_0317,Checked updated energy charge schedule published on the utility website.,neutral,electricity pricing,electricity_pricing_neutral_2,synthetic_energypulse,True
+syn_0318,Public consultation hearing on retail tariff revision is scheduled next week.,neutral,electricity pricing,electricity_pricing_neutral_3,synthetic_energypulse,True
+syn_0319,Reviewing fixed charge per kilowatt of sanctioned load for our office connection.,neutral,electricity pricing,electricity_pricing_neutral_4,synthetic_energypulse,True
+syn_0320,Updated domestic consumption slab thresholds take effect next billing cycle.,neutral,electricity pricing,electricity_pricing_neutral_5,synthetic_energypulse,True
+syn_0321,Checking whether home EV chargers require a separate metered tariff connection.,neutral,electricity pricing,electricity_pricing_neutral_6,synthetic_energypulse,True
+syn_0322,Downloaded the official tariff order document for commercial rate categories.,neutral,electricity pricing,electricity_pricing_neutral_7,synthetic_energypulse,True
+syn_0323,Regulator published current fuel surcharge rate per kilowatt-hour online.,neutral,electricity pricing,electricity_pricing_neutral_8,synthetic_energypulse,True
+syn_0324,Reviewing time-of-use rate hours listed in the revised electricity schedule.,neutral,electricity pricing,electricity_pricing_neutral_9,synthetic_energypulse,True
+syn_0325,Checked threshold unit slab limits for subsidized residential consumers.,neutral,electricity pricing,electricity_pricing_neutral_10,synthetic_energypulse,True
+syn_0326,Comparing commercial vs industrial per-unit electricity tariff tables.,neutral,electricity pricing,electricity_pricing_neutral_11,synthetic_energypulse,True
+syn_0327,"Junction streetlights have stayed dark for two weeks, creating pedestrian hazards.",negative,other,other_negative_0,synthetic_energypulse,True
+syn_0328,Overgrown tree branches touching high-tension wires need urgent trimming.,negative,other,other_negative_1,synthetic_energypulse,True
+syn_0329,Unlocked and broken meter enclosure on the public sidewalk poses a shock risk.,negative,other,other_negative_2,synthetic_energypulse,True
+syn_0330,Utility trench dug for underground cable work was left unpaved outside our gate.,negative,other,other_negative_3,synthetic_energypulse,True
+syn_0331,Abandoned concrete pole near the bus shelter obstructs road visibility.,negative,other,other_negative_4,synthetic_energypulse,True
+syn_0332,Web portal one-time password fails repeatedly during account login.,negative,other,other_negative_5,synthetic_energypulse,True
+syn_0333,Smart meter LCD screen went completely blank at our residence.,negative,other,other_negative_6,synthetic_energypulse,True
+syn_0334,No safety cones or barricades were placed around the open feeder trench.,negative,other,other_negative_7,synthetic_energypulse,True
+syn_0335,Decommissioned old meter was left behind after connection closure.,negative,other,other_negative_8,synthetic_energypulse,True
+syn_0336,Password reset link expires before the verification email arrives.,negative,other,other_negative_9,synthetic_energypulse,True
+syn_0337,Tangled third-party telecom cables are pulling down our street utility pole.,negative,other,other_negative_10,synthetic_energypulse,True
+syn_0338,Visible sparks from the streetlight timer box alarmed nearby residents.,negative,other,other_negative_11,synthetic_energypulse,True
+syn_0339,Streetlights have not worked along the hospital lane since last Friday.,negative,other,other_negative_12,synthetic_energypulse,True
+syn_0340,Broken concrete pole base near the school gate needs urgent replacement.,negative,other,other_negative_13,synthetic_energypulse,True
+syn_0341,Smart meter display never lights up when pressing the consumption check button.,negative,other,other_negative_14,synthetic_energypulse,True
+syn_0342,Open cable pit without warning tape poses a hazard to evening pedestrians.,negative,other,other_negative_15,synthetic_energypulse,True
+syn_0343,Consumer portal password reset is not working on mobile browsers.,negative,other,other_negative_16,synthetic_energypulse,True
+syn_0344,Rusted meter cabinet door hangs loose near the main apartment entrance.,negative,other,other_negative_17,synthetic_energypulse,True
+syn_0345,Line crew trimmed overhanging tree limbs away from power lines before storms.,positive,other,other_positive_0,synthetic_energypulse,True
+syn_0346,Newly installed LED streetlights brighten the entire avenue reliably every night.,positive,other,other_positive_1,synthetic_energypulse,True
+syn_0347,Contractors neatly repaved the footpath immediately after cable trenching.,positive,other,other_positive_2,synthetic_energypulse,True
+syn_0348,Smart meter upgrade across our apartment block ran smoothly and quickly.,positive,other,other_positive_3,synthetic_energypulse,True
+syn_0349,Energy conservation tips on the utility portal helped cut standby waste.,positive,other,other_positive_4,synthetic_energypulse,True
+syn_0350,Safety team repaired and locked every roadside feeder pillar near the school.,positive,other,other_positive_5,synthetic_energypulse,True
+syn_0351,Mobile app interface and outage map are intuitive and responsive.,positive,other,other_positive_6,synthetic_energypulse,True
+syn_0352,Leaning wooden pole was safely relocated away from our driveway entrance.,positive,other,other_positive_7,synthetic_energypulse,True
+syn_0353,Community electrical safety demonstration in our ward was informative and practical.,positive,other,other_positive_8,synthetic_energypulse,True
+syn_0354,Site cleanup after emergency underground jointing finished cleanly the same day.,positive,other,other_positive_9,synthetic_energypulse,True
+syn_0355,New tamper-proof meter boxes improved safety in our residential hallway.,positive,other,other_positive_10,synthetic_energypulse,True
+syn_0356,Streetlight repair team replaced faulty LED fixtures within twenty-four hours.,positive,other,other_positive_11,synthetic_energypulse,True
+syn_0357,Helpful energy audit checklist on the website reduced our standby consumption.,positive,other,other_positive_12,synthetic_energypulse,True
+syn_0358,Tree-pruning crew cleared all branches safely without damaging garden fences.,positive,other,other_positive_13,synthetic_energypulse,True
+syn_0359,Technicians affixed QR asset tags to distribution poles along our street today.,neutral,other,other_neutral_0,synthetic_energypulse,True
+syn_0360,Smart meter rollout survey team visited residential blocks this morning.,neutral,other,other_neutral_1,synthetic_energypulse,True
+syn_0361,Updated emergency SMS contact phone number on our consumer account profile.,neutral,other,other_neutral_2,synthetic_energypulse,True
+syn_0362,Streetlight dusk-to-dawn timer switch was recalibrated for winter sunset hours.,neutral,other,other_neutral_3,synthetic_energypulse,True
+syn_0363,Noticed underground power duct marker flags placed along the main avenue.,neutral,other,other_neutral_4,synthetic_energypulse,True
+syn_0364,Completed the annual household electrical safety checklist on the portal.,neutral,other,other_neutral_5,synthetic_energypulse,True
+syn_0365,Submitted an application to relocate our residential meter board during renovation.,neutral,other,other_neutral_6,synthetic_energypulse,True
+syn_0366,Checking smart meter cellular signal strength inside the basement meter room.,neutral,other,other_neutral_7,synthetic_energypulse,True
+syn_0367,Utility posted seasonal electrical safety tips on the community notice board.,neutral,other,other_neutral_8,synthetic_energypulse,True
+syn_0368,Survey crew mapped streetlight pole coordinates along the ring road.,neutral,other,other_neutral_9,synthetic_energypulse,True
+syn_0369,Scheduled safety audit of apartment meter rooms is set for next Wednesday.,neutral,other,other_neutral_10,synthetic_energypulse,True
+syn_0370,Updated residential profile notification preferences in the consumer app.,neutral,other,other_neutral_11,synthetic_energypulse,True

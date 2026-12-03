@@ -1,0 +1,69 @@
+services:
+  mysql:
+    image: mysql:8.0.36
+    container_name: energypulse-mysql
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?MYSQL_ROOT_PASSWORD must be set in .env}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-energypulse_db}
+      MYSQL_USER: ${MYSQL_USER:?MYSQL_USER must be set in .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?MYSQL_PASSWORD must be set in .env}
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ../database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../database/seed_data.sql:/docker-entrypoint-initdb.d/02-seed_data.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u$${MYSQL_USER} -p$${MYSQL_PASSWORD} --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    networks:
+      - energypulse_net
+
+  hadoop-sqoop:
+    build:
+      context: .
+      dockerfile: hadoop/Dockerfile
+    container_name: energypulse-hadoop-sqoop
+    hostname: hadoop-sqoop
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    env_file:
+      - ../.env
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-energypulse_db}
+      MYSQL_USER: ${MYSQL_USER:?MYSQL_USER must be set in .env}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?MYSQL_PASSWORD must be set in .env}
+      SQOOP_PASSWORD_FILE: ${SQOOP_PASSWORD_FILE:-/opt/sqoop-secrets/mysql.password}
+      SQOOP_IMPORT_TARGET_DIR: ${SQOOP_IMPORT_TARGET_DIR:-/energy_pulse/raw/feedback}
+      SQOOP_EXPORT_TABLE: ${SQOOP_EXPORT_TABLE:-feedback_export_staging}
+    ports:
+      - "127.0.0.1:9870:9870"
+      - "127.0.0.1:8088:8088"
+      - "127.0.0.1:9000:9000"
+    volumes:
+      - hadoop_dfs:/var/lib/hadoop
+      - hive_metastore:/var/lib/hive
+      - ./spark:/opt/spark-jobs:ro
+      - ./hive:/opt/hive-scripts:ro
+      - ./outputs:/opt/outputs
+    networks:
+      - energypulse_net
+
+volumes:
+  mysql_data:
+  hadoop_dfs:
+  hive_metastore:
+
+networks:
+  energypulse_net:
+    driver: bridge

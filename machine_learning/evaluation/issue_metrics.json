@@ -1,0 +1,987 @@
+{
+  "model_version": "issue-v1.0.0",
+  "selected_algorithm": "linear_svm",
+  "selection_criterion": "validation_macro_f1",
+  "warning": "Trained and evaluated solely on clearly labeled SYNTHETIC group-disjoint data. Metrics do not reflect real-world production accuracy.",
+  "splits": {
+    "dedup": {
+      "initial_rows": 370,
+      "malformed_dropped": 0,
+      "duplicates_dropped": 0,
+      "clean_rows": 370
+    },
+    "train_rows": 246,
+    "val_rows": 62,
+    "test_rows": 62,
+    "leakage_checks": {
+      "train_val_text_overlap": 0,
+      "train_test_text_overlap": 0,
+      "val_test_text_overlap": 0,
+      "group_overlap": 0
+    }
+  },
+  "validation_metrics": {
+    "multinomial_nb": {
+      "accuracy": 0.6613,
+      "macro_f1": 0.6684,
+      "weighted_f1": 0.6564,
+      "per_class": {
+        "billing": {
+          "precision": 0.8571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "support": 8
+        },
+        "customer service": {
+          "precision": 0.75,
+          "recall": 0.4286,
+          "f1": 0.5455,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.7778,
+          "recall": 1.0,
+          "f1": 0.875,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.6,
+          "recall": 0.375,
+          "f1": 0.4615,
+          "support": 8
+        },
+        "power interruption": {
+          "precision": 0.3913,
+          "recall": 0.9,
+          "f1": 0.5455,
+          "support": 10
+        },
+        "renewable energy": {
+          "precision": 1.0,
+          "recall": 0.7143,
+          "f1": 0.8333,
+          "support": 7
+        },
+        "supply quality": {
+          "precision": 0.6667,
+          "recall": 0.25,
+          "f1": 0.3636,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 1.0,
+          "recall": 0.8571,
+          "f1": 0.9231,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          6
+        ]
+      ],
+      "n_samples": 62
+    },
+    "logistic_regression": {
+      "accuracy": 0.7097,
+      "macro_f1": 0.7164,
+      "weighted_f1": 0.7047,
+      "per_class": {
+        "billing": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "support": 8
+        },
+        "customer service": {
+          "precision": 0.7143,
+          "recall": 0.7143,
+          "f1": 0.7143,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.7778,
+          "recall": 1.0,
+          "f1": 0.875,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 8
+        },
+        "power interruption": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 10
+        },
+        "renewable energy": {
+          "precision": 1.0,
+          "recall": 0.7143,
+          "f1": 0.8333,
+          "support": 7
+        },
+        "supply quality": {
+          "precision": 0.4286,
+          "recall": 0.375,
+          "f1": 0.4,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1": 0.9333,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "n_samples": 62
+    },
+    "linear_svm": {
+      "accuracy": 0.7097,
+      "macro_f1": 0.7179,
+      "weighted_f1": 0.7075,
+      "per_class": {
+        "billing": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "support": 8
+        },
+        "customer service": {
+          "precision": 0.7143,
+          "recall": 0.7143,
+          "f1": 0.7143,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.7778,
+          "recall": 1.0,
+          "f1": 0.875,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.5556,
+          "recall": 0.625,
+          "f1": 0.5882,
+          "support": 8
+        },
+        "power interruption": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 10
+        },
+        "renewable energy": {
+          "precision": 1.0,
+          "recall": 0.7143,
+          "f1": 0.8333,
+          "support": 7
+        },
+        "supply quality": {
+          "precision": 0.4286,
+          "recall": 0.375,
+          "f1": 0.4,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1": 0.8571,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          6
+        ]
+      ],
+      "n_samples": 62
+    }
+  },
+  "test_metrics": {
+    "multinomial_nb": {
+      "accuracy": 0.5323,
+      "macro_f1": 0.4908,
+      "weighted_f1": 0.4949,
+      "per_class": {
+        "billing": {
+          "precision": 0.5,
+          "recall": 0.4286,
+          "f1": 0.4615,
+          "support": 7
+        },
+        "customer service": {
+          "precision": 0.5714,
+          "recall": 0.5714,
+          "f1": 0.5714,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.5714,
+          "recall": 0.5714,
+          "f1": 0.5714,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.4,
+          "recall": 0.2857,
+          "f1": 0.3333,
+          "support": 7
+        },
+        "power interruption": {
+          "precision": 0.45,
+          "recall": 0.8182,
+          "f1": 0.5806,
+          "support": 11
+        },
+        "renewable energy": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875,
+          "support": 8
+        },
+        "supply quality": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 0.5,
+          "recall": 0.5714,
+          "f1": 0.5333,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          4,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          5,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4
+        ]
+      ],
+      "n_samples": 62
+    },
+    "logistic_regression": {
+      "accuracy": 0.5968,
+      "macro_f1": 0.6015,
+      "weighted_f1": 0.5964,
+      "per_class": {
+        "billing": {
+          "precision": 0.75,
+          "recall": 0.4286,
+          "f1": 0.5455,
+          "support": 7
+        },
+        "customer service": {
+          "precision": 0.5,
+          "recall": 0.5714,
+          "f1": 0.5333,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.8,
+          "recall": 0.5714,
+          "f1": 0.6667,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.4,
+          "recall": 0.5714,
+          "f1": 0.4706,
+          "support": 7
+        },
+        "power interruption": {
+          "precision": 0.4545,
+          "recall": 0.4545,
+          "f1": 0.4545,
+          "support": 11
+        },
+        "renewable energy": {
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "support": 8
+        },
+        "supply quality": {
+          "precision": 0.5714,
+          "recall": 0.5,
+          "f1": 0.5333,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 0.625,
+          "recall": 0.7143,
+          "f1": 0.6667,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          5
+        ]
+      ],
+      "n_samples": 62
+    },
+    "linear_svm": {
+      "accuracy": 0.6129,
+      "macro_f1": 0.6156,
+      "weighted_f1": 0.6106,
+      "per_class": {
+        "billing": {
+          "precision": 0.75,
+          "recall": 0.4286,
+          "f1": 0.5455,
+          "support": 7
+        },
+        "customer service": {
+          "precision": 0.5556,
+          "recall": 0.7143,
+          "f1": 0.625,
+          "support": 7
+        },
+        "electricity pricing": {
+          "precision": 0.8,
+          "recall": 0.5714,
+          "f1": 0.6667,
+          "support": 7
+        },
+        "other": {
+          "precision": 0.4,
+          "recall": 0.5714,
+          "f1": 0.4706,
+          "support": 7
+        },
+        "power interruption": {
+          "precision": 0.5,
+          "recall": 0.4545,
+          "f1": 0.4762,
+          "support": 11
+        },
+        "renewable energy": {
+          "precision": 0.8889,
+          "recall": 1.0,
+          "f1": 0.9412,
+          "support": 8
+        },
+        "supply quality": {
+          "precision": 0.5714,
+          "recall": 0.5,
+          "f1": 0.5333,
+          "support": 8
+        },
+        "voltage fluctuation": {
+          "precision": 0.625,
+          "recall": 0.7143,
+          "f1": 0.6667,
+          "support": 7
+        }
+      },
+      "confusion_matrix_labels": [
+        "billing",
+        "customer service",
+        "electricity pricing",
+        "other",
+        "power interruption",
+        "renewable energy",
+        "supply quality",
+        "voltage fluctuation"
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          5
+        ]
+      ],
+      "n_samples": 62
+    }
+  },
+  "exploratory_realworld_sample": [
+    {
+      "app_name": "Tibber",
+      "text_snippet": "The best thing about the app is that I always know what the power costs per kWh and can adjust my activities to that. And then I can keep an",
+      "predicted_issue": "electricity pricing",
+      "confidence": 0.361242,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "Have spent 3 minutes writing info, the rest they arrange. Seems very sewing and looking forward to seeing if things are going well. They res",
+      "predicted_issue": "power interruption",
+      "confidence": 0.389513,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "Have become a tiber customer from 22.10 and so far I am well pleased. Works clearly and see that Tibber is talking to me. Happened over from",
+      "predicted_issue": "customer service",
+      "confidence": 0.688734,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "After transition to tibes, I have full control over electricity consumption daily. Easy to get an overview and be able to plan daily when el",
+      "predicted_issue": "electricity pricing",
+      "confidence": 0.366156,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "This looks very good, I'm in to stay.",
+      "predicted_issue": "customer service",
+      "confidence": 0.233992,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "The app is easy to use, provides a good overview. Has connected to heart rate counts that give moment's values ??of consumption and producti",
+      "predicted_issue": "renewable energy",
+      "confidence": 0.484828,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "Have used the app for 2 weeks now, very satisfied???? stable and informative. Uses it with Tibber Pulse, provides top overview. Have connect",
+      "predicted_issue": "other",
+      "confidence": 0.333126,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "Thank you! Smart charging may not be very smart anyway. Tibber app turns off charging after I started it via Tesla's app. So when I was runn",
+      "predicted_issue": "other",
+      "confidence": 0.521629,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "Very happy after exchange! Waiting excitedly for more power ups :) Recommended :)",
+      "predicted_issue": "power interruption",
+      "confidence": 0.650033,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    },
+    {
+      "app_name": "Tibber",
+      "text_snippet": "This \"bonus\" that can be used to trade products for is as misleading as it is possible to become. Prices are much higher than found in other",
+      "predicted_issue": "electricity pricing",
+      "confidence": 0.768905,
+      "note": "Unlabeled real-world OSF app review (exploratory domain-shift check only)"
+    }
+  ]
+}

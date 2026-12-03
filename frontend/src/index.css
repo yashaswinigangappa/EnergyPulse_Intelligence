@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --ep-navy: #0f172a;
+  --ep-navy-light: #1e293b;
+  --ep-sky: #0ea5e9;
+  --ep-sky-soft: #e0f2fe;
+  --ep-green: #10b981;
+  --ep-green-soft: #d1fae5;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
