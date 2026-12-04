@@ -1,4 +1,4 @@
-name: EnergyPulse CI Pipeline
+﻿name: EnergyPulse CI Pipeline
 
 on:
   push:
@@ -63,7 +63,7 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-         - name: Build backend Docker image
+      - name: Build backend Docker image
         if: github.event_name != 'pull_request'
         run: |
           docker build \
@@ -77,7 +77,7 @@ jobs:
           docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:latest
           docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:${{ github.sha }}
 
-          - name: Build frontend Docker image
+      - name: Build frontend Docker image
         if: github.event_name != 'pull_request'
         run: |
           docker build \
