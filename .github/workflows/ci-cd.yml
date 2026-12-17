@@ -91,7 +91,7 @@ jobs:
       - name: Stage 1 - Checkout source code
         uses: actions/checkout@v4
 
-         - name: Validate Docker Compose configurations
+      - name: Validate Docker Compose configurations
         env:
           MYSQL_ROOT_PASSWORD: ci_root_password
           MYSQL_USER: ci_user
