@@ -1,4 +1,4 @@
-﻿name: EnergyPulse CI Pipeline
+﻿name: EnergyPulse CI/CD Pipeline
 
 on:
   push:
@@ -13,15 +13,16 @@ permissions:
   contents: read
 
 jobs:
-  test-and-build:
-    name: Test and Build EnergyPulse
+  # Stage 1 & 2: Checkout + Python / Flask / ML Automated Testing
+  backend-test:
+    name: Stage 2 - Backend & ML Tests
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Stage 1 - Checkout source code
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -33,60 +34,180 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
 
-      - name: Run backend tests
+      - name: Run Pytest suite (API & ML pipeline)
         run: |
           python -m pytest -q tests/test_backend_api.py tests/test_ml_pipeline.py
 
-      - name: Set up Node.js
+      - name: Validate Flask API health & ML model loading
+        run: |
+          python - <<'EOF'
+          from backend.app import create_app
+
+          app = create_app(config_overrides={"jwt_secret_key": "ci_validation_secret_key_12345"})
+          client = app.test_client()
+          resp = client.get("/api/health")
+          assert resp.status_code == 200, resp.status_code
+          assert resp.get_json() == {"status": "ok", "service": "energypulse-backend"}
+          pred = app.extensions["ml_service"].analyze("Frequent power cuts in Pune since morning.")
+          assert pred["sentiment"] in {"positive", "negative", "neutral"}
+          print("Backend API & ML validation passed:", pred["model_version"])
+          EOF
+
+  # Stage 1 & 3: Checkout + Node / Vitest / React Build
+  frontend-test:
+    name: Stage 3 - Frontend Tests & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Stage 1 - Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
         uses: actions/setup-node@v4
         with:
           node-version: "24"
           cache: npm
           cache-dependency-path: frontend/package-lock.json
 
-      - name: Install frontend dependencies
+      - name: Install npm dependencies
         working-directory: frontend
         run: npm ci
 
-      - name: Run frontend tests
+      - name: Run Vitest unit tests
         working-directory: frontend
         run: npm test
 
-      - name: Build frontend
+      - name: Build React production bundle
         working-directory: frontend
         run: npm run build
 
+  # Stage 4: Docker Compose validation, image build & container smoke tests (runs on PRs too)
+  docker-build:
+    name: Stage 4 - Docker Build & Validation
+    runs-on: ubuntu-latest
+    needs: [backend-test, frontend-test]
+
+    steps:
+      - name: Stage 1 - Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose configurations
+        run: |
+          cp .env.example .env
+          docker compose config -q
+          docker compose -f bigdata/docker-compose.yml config -q
+          rm -f .env
+
+      - name: Build backend Docker image
+        run: |
+          docker build \
+            -t energypulse-backend:${{ github.sha }} \
+            -t energypulse-backend:latest \
+            -f backend/Dockerfile .
+
+      - name: Build frontend Docker image
+        run: |
+          docker build \
+            -t energypulse-frontend:${{ github.sha }} \
+            -t energypulse-frontend:latest \
+            -f frontend/Dockerfile ./frontend
+
+      - name: Validate built images & API proxy smoke test
+        run: |
+          docker image inspect energypulse-backend:${{ github.sha }} >/dev/null
+          docker image inspect energypulse-frontend:${{ github.sha }} >/dev/null
+
+          docker network create ci-smoke-net
+          docker run -d --name ci-backend \
+            --network ci-smoke-net --network-alias backend \
+            -e FLASK_ENV=production \
+            -e FLASK_HOST=0.0.0.0 \
+            -e FLASK_PORT=5000 \
+            -e JWT_SECRET_KEY="ci_smoke_test_jwt_secret_key_987654" \
+            -e MYSQL_HOST=127.0.0.1 \
+            -e MYSQL_USER=ci_user \
+            -e MYSQL_PASSWORD=ci_pass \
+            -e MYSQL_DATABASE=energypulse_db \
+            energypulse-backend:${{ github.sha }}
+
+          docker run -d --name ci-frontend \
+            --network ci-smoke-net \
+            -p 18080:80 \
+            energypulse-frontend:${{ github.sha }}
+
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:18080/api/health | grep -Eq '"status"[[:space:]]*:[[:space:]]*"ok"'; then
+              break
+            fi
+            sleep 1
+          done
+
+          curl -fsS http://127.0.0.1:18080/api/health | grep -Eq '"status"[[:space:]]*:[[:space:]]*"ok"'
+          curl -fsS http://127.0.0.1:18080/ | grep -qi "EnergyPulse Intelligence"
+          docker exec ci-frontend nginx -t
+
+      - name: Clean up smoke test containers
+        if: always()
+        run: |
+          docker rm -f ci-frontend ci-backend 2>/dev/null || true
+          docker network rm ci-smoke-net 2>/dev/null || true
+
+  # Stage 5: Docker Hub Publishing (main branch push or manual workflow_dispatch only)
+  docker-publish:
+    name: Stage 5 - Publish to Docker Hub
+    runs-on: ubuntu-latest
+    needs: [backend-test, frontend-test, docker-build]
+    if: >-
+      github.event_name != 'pull_request' &&
+      ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
+       github.event_name == 'workflow_dispatch')
+
+    steps:
+      - name: Stage 1 - Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Verify Docker Hub secrets are configured
+        env:
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [ -z "$DOCKERHUB_USERNAME" ] || [ -z "$DOCKERHUB_TOKEN" ]; then
+            echo "ERROR: DOCKERHUB_USERNAME and DOCKERHUB_TOKEN GitHub Secrets must be set." >&2
+            exit 1
+          fi
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
       - name: Login to Docker Hub
-        if: github.event_name != 'pull_request'
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      - name: Build backend Docker image
-        if: github.event_name != 'pull_request'
-        run: |
-          docker build \
-            -t ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:latest \
-            -t ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:${{ github.sha }} \
-            -f backend/Dockerfile .
+      - name: Build and push backend image (latest & commit SHA)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: backend/Dockerfile
+          push: true
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:${{ github.sha }}
 
-      - name: Push backend Docker image
-        if: github.event_name != 'pull_request'
-        run: |
-          docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:latest
-          docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:${{ github.sha }}
+      - name: Build and push frontend image (latest & commit SHA)
+        uses: docker/build-push-action@v6
+        with:
+          context: ./frontend
+          file: frontend/Dockerfile
+          push: true
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:${{ github.sha }}
 
-      - name: Build frontend Docker image
-        if: github.event_name != 'pull_request'
+      - name: Verify published Docker Hub manifests
         run: |
-          docker build \
-            -t ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:latest \
-            -t ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:${{ github.sha }} \
-            -f frontend/Dockerfile ./frontend
-
-      - name: Push frontend Docker image
-        if: github.event_name != 'pull_request'
-        run: |
-          docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:latest
-          docker push ${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:${{ github.sha }}
+          docker buildx imagetools inspect "${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:${{ github.sha }}" >/dev/null
+          docker buildx imagetools inspect "${{ secrets.DOCKERHUB_USERNAME }}/energypulse-backend:latest" >/dev/null
+          docker buildx imagetools inspect "${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:${{ github.sha }}" >/dev/null
+          docker buildx imagetools inspect "${{ secrets.DOCKERHUB_USERNAME }}/energypulse-frontend:latest" >/dev/null

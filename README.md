@@ -30,13 +30,18 @@ EnergyPulse_Intelligence/
 ├── database/                  # schema.sql & seed_data.sql (240 clearly labeled SYNTHETIC rows)
 ├── documentation/             # architecture.md, database_design.md, api_documentation.md, setup_guide.md, demo_script.md
 ├── tests/                     # ML, backend API, and live end-to-end integration tests
+├── .github/workflows/ci-cd.yml# 5-stage GitHub Actions CI/CD pipeline (Pytest, Vitest, Docker, Docker Hub)
+├── docker-compose.yml         # Containerized Flask backend + React/Nginx frontend integrated with bigdata_energypulse_net
 ├── .env.example               # Environment variable template (never commit .env)
+├── .dockerignore              # Root Docker build context exclusions
 └── .gitignore
 ```
 
 ---
 
 ## Quickstart
+
+### Option A: Containerized Web Stack + Big Data Stack (Docker Compose)
 
 1. **Configure Environment**:
    ```powershell
@@ -51,11 +56,21 @@ EnergyPulse_Intelligence/
    ```powershell
    python backend/create_admin.py
    ```
-4. **Run Flask Backend**:
+4. **Start Containerized Backend & Frontend (Nginx on `:8080`)**:
+   ```powershell
+   docker compose up -d --build
+   ```
+   - Frontend: `http://localhost:8080`
+   - Backend Health (proxied via Nginx): `http://localhost:8080/api/health`
+
+### Option B: Local Dev Servers (Backend + Vite)
+
+1. Follow Steps 1–3 above (`bigdata/docker-compose.yml` + `backend/create_admin.py`).
+2. **Run Flask Backend**:
    ```powershell
    python backend/app.py
    ```
-5. **Run React Frontend**:
+3. **Run React Frontend**:
    ```powershell
    cd frontend
    npm install
@@ -63,7 +78,7 @@ EnergyPulse_Intelligence/
    ```
    Open `http://localhost:5173`.
 
-See [documentation/setup_guide.md](documentation/setup_guide.md) for full Big Data setup and verified Phase 1 & Phase 2 outputs.
+See [documentation/setup_guide.md](documentation/setup_guide.md) for full Big Data setup and verified Phase 1 & Phase 2 outputs, and [documentation/devops_guide.md](documentation/devops_guide.md) for Docker, CI/CD, Docker Hub, and security details.
 
 ---
 
@@ -89,6 +104,7 @@ See [documentation/setup_guide.md](documentation/setup_guide.md) for full Big Da
 
 ## Documentation Index
 - [Architecture Overview](documentation/architecture.md)
+- [DevOps, Docker & CI/CD Guide](documentation/devops_guide.md)
 - [Database Design](documentation/database_design.md)
 - [REST API Reference](documentation/api_documentation.md)
 - [Big Data Setup & Phase 1/2 Evidence](documentation/setup_guide.md)
